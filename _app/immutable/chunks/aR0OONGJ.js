@@ -1,0 +1,1 @@
+import{$ as e,R as t,tt as n}from"./BdVdBuYO.js";var r=new class{#e=n(!1);get experienceOpened(){return t(this.#e)}set experienceOpened(t){e(this.#e,t,!0)}#t=n(!1);get projectOpened(){return t(this.#t)}set projectOpened(t){e(this.#t,t,!0)}setExperienceOpened=e=>{this.experienceOpened=e};setProjectOpened=e=>{this.projectOpened=e}};export{r as t};
